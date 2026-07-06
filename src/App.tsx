@@ -1,19 +1,28 @@
 import { Hero } from "./components/Hero";
-import { Skills } from "./components/Skills";
-import Nav from "./components/Nav";
+
+import { Nav } from "./components/Nav";
+
 import { Projects } from "./components/Projects";
-import Contact from "./components/contacts";
+
 import { Footer } from "./components/Footer";
-
-
+import { About } from "./components/About";
+import { Stack } from "./components/Stack";
+import { Experience } from "./components/Experience";
+import { Testimonials } from "./components/Testimonials";
+import { Contact } from "./components/contacts";
+// import { EducationCerts } from "./components/EducationCerts";
 
 function App() {
   return (
     <div className="app">
       <Nav />
       <Hero />
+      <About />
+      <Stack />
       <Projects />
-      <Skills />
+      {/* <EducationCerts /> */}
+      <Experience />
+      <Testimonials />
       <Contact />
       <Footer />
     </div>
